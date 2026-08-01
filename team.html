@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>編集ワークブック — LaShade認定セミナー（社内用）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Shippori+Mincho+B1:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f3ec;--card:#fffdf9;--ink:#3a2f28;--sub:#7a6a5b;--brown:#6d5440;--gold:#a8823f;--pink:#b98b82;--hairline:#e5dccf;--pill:#efe7d9;--warn:#f3e6e2;--warn-ink:#96604f;--good:#e8ede3;--good-ink:#5c6e4f}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:'Zen Kaku Gothic New',sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px 90px}
+header{padding:52px 0 30px;border-bottom:1px solid var(--hairline)}
+.brand{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:14px;letter-spacing:.32em;color:var(--gold);text-transform:uppercase}
+h1{font-family:'Shippori Mincho B1',serif;font-size:clamp(22px,4.6vw,30px);font-weight:700;margin:10px 0 6px;letter-spacing:.05em}
+.meta{font-size:12.5px;color:var(--sub);letter-spacing:.1em}
+.tag{display:inline-block;font-size:11px;background:var(--warn);color:var(--warn-ink);border-radius:99px;padding:2px 12px;margin-left:10px;letter-spacing:.12em;vertical-align:3px}
+.dued{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.dued .d{background:var(--card);border:1px solid var(--hairline);border-radius:10px;padding:10px 16px;font-size:13px}
+.dued .d b{font-family:'Cormorant Garamond',serif;font-size:17px;letter-spacing:.06em;color:var(--brown);font-weight:500;margin-right:6px}
+section{margin-top:46px}
+.eyebrow{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:13px;letter-spacing:.28em;color:var(--gold);text-transform:uppercase;margin-bottom:6px}
+h2{font-family:'Shippori Mincho B1',serif;font-size:clamp(18px,3.4vw,22px);font-weight:700;margin-bottom:14px;letter-spacing:.04em}
+h2 small{font-family:'Zen Kaku Gothic New',sans-serif;font-size:12px;font-weight:400;color:var(--sub);margin-left:10px;letter-spacing:.05em}
+.tblwrap{overflow-x:auto;background:var(--card);border:1px solid var(--hairline);border-radius:12px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:640px}
+th{font-size:12px;letter-spacing:.1em;color:var(--sub);font-weight:500;text-align:left;padding:12px 16px;border-bottom:1px solid var(--hairline);background:#faf6ee;white-space:nowrap}
+td{padding:11px 16px;border-bottom:1px solid #f0e9dd;vertical-align:top}
+tr:last-child td{border-bottom:none}
+td.clip{font-family:'Cormorant Garamond',serif;font-size:15px;letter-spacing:.05em;color:var(--brown);white-space:nowrap}
+.pill{display:inline-block;font-size:11px;background:var(--pill);color:var(--brown);border-radius:99px;padding:1px 10px;white-space:nowrap}
+.pill.w{background:var(--warn);color:var(--warn-ink)}
+.pill.g{background:var(--good);color:var(--good-ink)}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.rules .r{background:var(--card);border:1px solid var(--hairline);border-radius:12px;padding:16px 18px;font-size:13.5px}
+.rules .r b{display:block;font-size:14.5px;margin-bottom:4px}
+.check{list-style:none}
+.check li{background:var(--card);border:1px solid var(--hairline);border-radius:10px;padding:12px 16px 12px 44px;margin-top:10px;font-size:14px;position:relative}
+.check li::before{content:"□";position:absolute;left:16px;top:11px;font-size:16px;color:var(--pink)}
+.check li b{color:var(--brown)}
+.check li small{display:block;color:var(--sub);font-size:12.5px;margin-top:2px}
+.note{background:#faf6ee;border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:14px 18px;font-size:13.5px;margin-top:14px}
+.steps{counter-reset:st;list-style:none;margin-top:6px}
+.steps li{counter-increment:st;position:relative;padding:14px 18px 14px 58px;background:var(--card);border:1px solid var(--hairline);border-radius:12px;margin-top:10px;font-size:14px}
+.steps li::before{content:counter(st);position:absolute;left:20px;top:14px;font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--gold)}
+footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--hairline);text-align:center;font-size:12px;color:var(--sub);letter-spacing:.12em}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="brand">LaShade Certified Seminar</p>
+  <h1>編集ワークブック<span class="tag">社内・編集チーム用</span></h1>
+  <p class="meta">2026.08.01 版 ｜ 素材: 7/30撮影 4カメ（A〜D）＋文字起こし ｜ 文字起こし: 38_みほネイル/07_撮影動画の文字起こし/</p>
+  <div class="dued">
+    <div class="d"><b>8/7</b>先方スライド支給</div>
+    <div class="d"><b>9月〜</b>章ロットごと先方レビュー</div>
+    <div class="d"><b>10/16–17</b>完全フィックス納品</div>
+    <div class="d"><b>10月中</b>リリース</div>
+  </div>
+</header>
+
+<section>
+  <p class="eyebrow">Structure</p>
+  <h2>全体構成 — 約50本を3タイプで量産<small>節単位（1テーマ=1本）</small></h2>
+  <div class="tblwrap"><table>
+    <tr><th>タイプ</th><th>本数目安</th><th>対象</th><th>素材</th><th>着手条件</th></tr>
+    <tr><td><b>A. 本人実写</b></td><td>5本</td><td>1-1〜1-4＋全体エンディング</td><td>C0004 / C0005</td><td><span class="pill g">今すぐ可</span></td></tr>
+    <tr><td><b>B. 実技＋AI音声</b></td><td>約30本</td><td>PART4〜6（手順・オフ・トラブル・エクステ）</td><td>C0006〜C0013＋A/C/Dカメ</td><td><span class="pill w">AI音声待ち</span></td></tr>
+    <tr><td><b>C. スライド＋AI音声</b></td><td>約15本</td><td>Chapter0・1-5/1-6・PART2・PART3</td><td>スライド＋物撮りカット</td><td><span class="pill w">スライド8/7＋AI音声待ち</span></td></tr>
+  </table></div>
+</section>
+
+<section>
+  <p class="eyebrow">Rules</p>
+  <h2>全体編集ルール</h2>
+  <div class="rules">
+    <div class="r"><b>一人称で統一</b>「わたしは／わたしが」。第三者目線の言い回しが残るテイクは使わない</div>
+    <div class="r"><b>視聴順に依存しない</b>「このあと」「次に」が入ったテイクはNG。どの順で見ても成立させる</div>
+    <div class="r"><b>用語は「塗布」</b>テロップ含め「塗る」→「塗布する」に統一</div>
+    <div class="r"><b>音声方針</b>本人音声は1-1〜1-4＋全体EDのみ。他は全てAI音声（各章OP/EDもAI化が現場確定）</div>
+  </div>
+</section>
+
+<section>
+  <p class="eyebrow">Type A</p>
+  <h2>本人実写 5本 — 編集ノート<small>タイムコードはBカメ C0004.srt 基準</small></h2>
+  <div class="tblwrap"><table>
+    <tr><th>動画</th><th>イン点目安</th><th>ノート</th></tr>
+    <tr><td>1-1 作った理由</td><td class="clip">C0004 00:22〜</td><td>本文は通し収録済み。冒頭の名乗り入りクリーンテイクなし → <b>挨拶なし開始を採用</b>（各動画のOPはAI音声が担うため実害なし・要最終確認）</td></tr>
+    <tr><td>1-2 ウェルネスネイルとは</td><td class="clip">C0004 04:39〜17:09</td><td>6つの構成要素は<b>日本語言い直し版を採用</b>（カタカナ英語版は不使用と現場決定）</td></tr>
+    <tr><td>1-3 業界の現状と課題</td><td class="clip">C0004 17:13〜25:54</td><td>「酢酸エチル／揮発性」の箇所のみ単独通しがない → 2テイクの<b>組み合わせ編集</b>で成立させる</td></tr>
+    <tr><td>1-4 目指す未来</td><td class="clip">C0004 25:58〜 ＋ 1:03:20〜</td><td>完走テイクあり。<b>本人テイクとAI音声版を比較して採用を決める</b>（現場合意済みの判断保留事項）</td></tr>
+    <tr><td>全体エンディング</td><td class="clip">C0005 00:20〜04:22</td><td>同一文の言い直しが複数あるため<b>OK部分の選別と間詰め必須</b></td></tr>
+  </table></div>
+  <p class="note">1-5・1-6はAI音声方針だが、C0004内に本人の保険テイクあり。AI音声の仕上がりと比較して良い方を採用してよい。</p>
+</section>
+
+<section>
+  <p class="eyebrow">Type B</p>
+  <h2>実技素材マップ<small>クリップ→内容の対応（詳細はSRT検索）</small></h2>
+  <div class="tblwrap"><table>
+    <tr><th>クリップ</th><th>内容</th><th>編集メモ</th></tr>
+    <tr><td class="clip">C0006<span style="color:var(--sub);font-size:11px;">（62分）</span></td><td>プレパレーション〜基本実技の通し</td><td>撮了サイン「技術終わりです」。マシンケアの差し込みはC0008から持ってくる（現場指示）</td></tr>
+    <tr><td class="clip">C0007<span style="color:var(--sub);font-size:11px;">（14分）</span></td><td>簡単オフ一式</td><td>撮了「オフ終わり」。ピンセット引っ張りNGデモは未収録＝ナレーションでカバー</td></tr>
+    <tr><td class="clip">C0008<span style="color:var(--sub);font-size:11px;">（31分）</span></td><td>マシン・ビット紹介／フィルイン</td><td>ビット角度の寄りあり（序盤）。商品ビジュアルとしてタイプCにも流用可</td></tr>
+    <tr><td class="clip">C0009<span style="color:var(--sub);font-size:11px;">（49分）</span></td><td>ジェル塗布の 薄すぎ／厚すぎ／正常</td><td>3点比較セット収録済み（71行目〜・120行目〜）。凸凹傷のアップ比較あり</td></tr>
+    <tr><td class="clip">C0010<span style="color:var(--sub);font-size:11px;">（14分）</span></td><td>硬化不良・拭き取りNG・リムーバー過多</td><td>NG/OK実演。全編判読良好</td></tr>
+    <tr><td class="clip">C0011<span style="color:var(--sub);font-size:11px;">（18分）</span></td><td>亀裂リペア2パターン</td><td>OKサインあり。実亀裂なし＝赤ライン見立て → インサート方針を要決定</td></tr>
+    <tr><td class="clip">C0012<span style="color:var(--sub);font-size:11px;">（50分）</span></td><td>エクステ: フルチップ → ネイルチップフォーム</td><td>「完成です」まで収録。<b>冒頭の「別セミナーに切り出し」対象範囲を確定してから使用</b></td></tr>
+    <tr><td class="clip">C0013<span style="color:var(--sub);font-size:11px;">（5分）</span></td><td>エクステ: ポイント版＋白バック物撮り</td><td>四方・斜めの画あり。バッテリー警告下収録→映像の途切れを確認</td></tr>
+  </table></div>
+  <p class="note">ナレーションは<b>AI音声の後入れが前提</b>（現場合意済み）。現場音声はイン点探しの編集ガイドとして使う。映像化しない現場決定: シェイクの選択・エッジ塗布不足＝口頭説明のみ／曇りトップ比較＝なし／プレプライマー＝見送り。</p>
+</section>
+
+<section>
+  <p class="eyebrow">Decisions Needed</p>
+  <h2>編集着手前に決めること（5件）</h2>
+  <ul class="check">
+    <li><b>① 冒頭挨拶の扱い</b> — 挨拶なし開始を採用するか、挨拶のみAI音声で合成するか<small>推奨: 挨拶なし開始（各動画OPはAI音声が担う）</small></li>
+    <li><b>② 1-4の音声</b> — 本人テイク採用かAI差し替えか（映像確認のうえ比較判断）</li>
+    <li><b>③ 亀裂の見せ方</b> — 赤ライン合成か、実爪風インサートの後日物撮りか</li>
+    <li><b>④ セルフオフ</b> — 未収録。既存オフ映像＋AIナレーションで構成 or 簡単オフ章に統合</li>
+    <li><b>⑤ テロップ2件</b> — PLEX従来比較のポイント文言／「スライドキュア」正式表記（先方確認中）</li>
+  </ul>
+</section>
+
+<section>
+  <p class="eyebrow">Pickups</p>
+  <h2>拾い残し・確認チェックリスト<small>いずれも短時間・撮影日は不要</small></h2>
+  <ul class="check">
+    <li>AI音声用ボイスサンプルの所在確認<small>C0013末尾で収録移行中に終了。別デバイス収録の有無を成瀬さんに確認中</small></li>
+    <li>削りNGデモ／Tip Stick 1/4量見せの寄り／「先端2mm角度カット」の映像有無を実映像で確認</li>
+    <li>ファイバージェル差し込みカットなし → 台本を「シルク」のみに修正が簡単</li>
+    <li>C0013物撮りの途切れ有無（バッテリー警告下収録）</li>
+    <li>4カメ（A/B/C/D）同期。Dカメのみ+1クリップ（C0014・撮了直後の小カット）あり</li>
+  </ul>
+</section>
+
+<section>
+  <p class="eyebrow">Workflow</p>
+  <h2>次の実務</h2>
+  <ol class="steps">
+    <li><b>4カメのマルチカム同期</b> — 同名クリップ同士（Bカメ基準）</li>
+    <li><b>OKテイク選定表の作成</b> — 文字起こしSRTから本番区間を抽出し、クリップ×イン/アウト点の一覧に</li>
+    <li><b>タイプA 5本の粗編 → 社内確認 → 先方共有</b> — 最初の見せ球</li>
+  </ol>
+  <p class="note">文字起こしの使い方: 各クリップの発言は `07_撮影動画の文字起こし/クリップ名.srt` で秒単位検索できる。NG・段取り会話も全部入りなので「はいOKです」等の撮了サイン前後が本番区間の目印。詳細な収録検証は同フォルダ「撮影カバレッジ監査_2026-08-01.md」参照。</p>
+</section>
+
+<footer>
+  <p>MIHONAILS × PRORIUM ｜ 編集チーム用リファレンス（同URLのまま更新されます）</p>
+</footer>
+
+</div>
+</body>
+</html>
