@@ -2,228 +2,211 @@
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
-<title>制作ハブ — MihoNails / LaShade認定セミナー</title>
+<title>制作ハブ — MihoNails / LaShade認定セミナー（全7本）</title>
 <style>
 :root{--bg:#f7f5f1;--paper:#fff;--ink:#2e2822;--sub:#6d6154;--brown:#603826;--gold:#a8823f;--line:#e3dcd0;--warnb:#c9694a;--edit:#4a6b8a;--design:#8a5f9e}
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:var(--bg);color:var(--ink);font-family:'Hiragino Kaku Gothic ProN','Yu Gothic',sans-serif;line-height:1.9;font-size:14px;word-break:auto-phrase}
-.wrap{max-width:1080px;margin:0 auto;padding:34px 20px 90px}
-header{border-bottom:3px solid var(--brown);padding-bottom:16px}
-h1{font-size:24px;letter-spacing:.04em}
-.meta{color:var(--sub);font-size:12.5px;margin-top:6px}
-nav{position:sticky;top:0;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line);z-index:5;font-size:13px}
-nav a{color:var(--brown);text-decoration:none;margin-right:18px;font-weight:700}
-nav a:hover{text-decoration:underline}
-section{margin-top:48px}
-h2{font-size:19px;letter-spacing:.03em;padding:10px 16px;border-radius:6px;color:#fff;margin-bottom:16px}
-h2 .who{font-size:12px;font-weight:400;opacity:.85;margin-left:12px}
-h3{font-size:15px;margin:22px 0 8px;color:var(--brown)}
-.alert{background:#fdf3ee;border:1px solid var(--warnb);border-left:6px solid var(--warnb);padding:15px 20px;margin:14px 0;border-radius:4px}
+body{background:var(--bg);color:var(--ink);font-family:'Hiragino Kaku Gothic ProN','Yu Gothic',sans-serif;line-height:1.85;font-size:14px;word-break:auto-phrase}
+.wrap{max-width:980px;margin:0 auto;padding:32px 20px 90px}
+header{border-bottom:3px solid var(--brown);padding-bottom:14px}
+h1{font-size:23px;letter-spacing:.03em}
+.meta{color:var(--sub);font-size:12.5px;margin-top:5px}
+nav{position:sticky;top:0;background:var(--bg);padding:9px 0;border-bottom:1px solid var(--line);z-index:5;font-size:13px}
+nav a{color:var(--brown);text-decoration:none;margin-right:16px;font-weight:700}
+section{margin-top:44px}
+h2{font-size:18px;padding:9px 15px;border-radius:6px;color:#fff;margin-bottom:14px}
+.alert{background:#fdf3ee;border:1px solid var(--warnb);border-left:6px solid var(--warnb);padding:14px 18px;margin:12px 0;border-radius:4px}
 .alert b{color:#8f3f28}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:16px 20px;margin-top:12px}
-.step{background:var(--paper);border:1px solid var(--line);border-radius:6px;margin-top:14px;overflow:hidden}
-.step .head{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center;padding:12px 16px;background:#faf7f2;border-bottom:1px solid var(--line)}
-.step .no{font-size:20px;font-weight:800;color:var(--gold)}
-.step .head h4{font-size:15px}
-.step .body{padding:14px 18px 16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
-.step .cell b{display:block;font-size:11.5px;letter-spacing:.1em;color:var(--sub);margin-bottom:4px}
-.step .cell{font-size:13px;line-height:1.85}
-ul.p{margin:4px 0 0 1.2em} ul.p li{margin:4px 0}
-table{border-collapse:collapse;width:100%;background:var(--paper);font-size:12.5px;margin-top:12px}
-th{background:var(--brown);color:#fff;padding:8px 10px;text-align:left;font-weight:600;white-space:nowrap}
-td{border-bottom:1px solid var(--line);padding:7px 10px;vertical-align:top}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:10px;margin-top:10px}
+.kv .k{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:12px 15px;font-size:12.5px;line-height:1.8}
+.kv .k b{display:block;color:var(--brown);font-size:12px;margin-bottom:3px}
+.vid{background:var(--paper);border:1px solid var(--line);border-radius:6px;margin-top:12px;overflow:hidden}
+.vhead{display:grid;grid-template-columns:52px minmax(0,1fr);align-items:center;padding:13px 16px;gap:4px}
+.vno{font-size:26px;font-weight:800;color:var(--gold);text-align:center}
+.vhead h3{font-size:15.5px;font-family:ui-monospace,Menlo,monospace}
+.vmeta{font-size:12px;color:var(--sub);margin-top:3px}
+.tag{display:inline-block;font-size:10.5px;padding:1px 9px;border-radius:3px;font-weight:700}
+details{border-top:1px solid var(--line)}
+summary{cursor:pointer;padding:9px 16px;font-size:12.5px;font-weight:700;color:var(--edit);background:#fafbfc}
+details>div{padding:0 14px 14px}
+table{border-collapse:collapse;width:100%;background:var(--paper);font-size:12px;margin-top:10px}
+th{background:var(--brown);color:#fff;padding:7px 9px;text-align:left;font-weight:600;white-space:nowrap}
+td{border-bottom:1px solid var(--line);padding:6px 9px;vertical-align:top}
 tr:nth-child(even) td{background:#faf8f4}
-td.c{white-space:nowrap;text-align:center} td.s{font-size:11.5px;color:var(--sub)}
-td.grp{background:var(--brown)!important;color:#fff;font-weight:700;padding:9px 12px;letter-spacing:.04em}
-code{font-family:ui-monospace,Menlo,monospace;font-size:11.5px;background:#f0ece4;padding:1px 6px;border-radius:3px;white-space:nowrap}
-.tag{display:inline-block;font-size:10.5px;padding:2px 8px;border-radius:3px;white-space:nowrap;font-weight:700}
-.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:6px}
-.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin-top:12px}
-.kv .k{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:13px 15px;font-size:12.5px}
-.kv .k b{display:block;color:var(--brown);font-size:12px;margin-bottom:4px}
-details{background:var(--paper);border:1px solid var(--line);border-radius:6px;margin-top:12px}
-summary{cursor:pointer;padding:12px 16px;font-weight:700;color:var(--brown);font-size:13.5px}
-details>div{padding:4px 18px 16px}
-.pill{display:inline-block;font-size:11px;font-weight:700;padding:2px 10px;border-radius:99px;margin-right:6px}
-footer{margin-top:70px;border-top:1px solid var(--line);padding-top:16px;color:var(--sub);font-size:12px;text-align:center}
-.sw{display:inline-block;width:13px;height:13px;border-radius:3px;vertical-align:-2px;margin-right:4px;border:1px solid rgba(0,0,0,.1)}
+td.c{white-space:nowrap} td.s{font-size:11px;color:var(--sub)}
+code{font-family:ui-monospace,Menlo,monospace;font-size:11.5px;background:#f0ece4;padding:1px 6px;border-radius:3px}
+.tablewrap{overflow-x:auto}
+.step{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:14px 16px;margin-top:10px;font-size:13px}
+.step .n{font-size:22px;font-weight:800;color:var(--gold);text-align:center}
+.step b.t{display:block;font-size:14px;margin-bottom:4px;color:var(--ink)}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-2px;margin-right:3px;border:1px solid rgba(0,0,0,.1)}
+footer{margin-top:60px;border-top:1px solid var(--line);padding-top:14px;color:var(--sub);font-size:12px;text-align:center}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
-  <h1>制作ハブ — MihoNails / LaShade認定セミナー</h1>
-  <p class="meta">2026-08-10 版 ｜ 編集担当・素材制作（映像事業部）の共通入口 ｜ PRORIUM ｜ このページは同じURLのまま更新されます</p>
+  <h1>制作ハブ — LaShade認定セミナー（納品動画 全7本）</h1>
+  <p class="meta">2026-08-10版 ｜ 編集担当・映像事業部の共通入口 ｜ 同じURLのまま更新されます</p>
 </header>
 <nav>
-  <a href="#policy">⚡ 全体方針</a>
-  <a href="#edit">🎬 編集担当のやること</a>
-  <a href="#design">🎨 素材制作（映像事業部）</a>
-  <a href="#take">📼 テイク対応表</a>
-  <a href="#list">📋 納品一覧</a>
-  <a href="#spec">⚙ 仕様・リンク</a>
+  <a href="#policy">⚡ 方針</a><a href="#pkg">📦 パッケージ</a><a href="#videos">📋 動画7本</a>
+  <a href="#flow">🎬 編集の進め方</a><a href="#design">🎨 素材制作</a><a href="#spec">⚙ 仕様</a>
 </nav>
 
-<!-- ================= 全体方針 ================= -->
 <section id="policy">
-  <h2 style="background:var(--brown)">⚡ まずこれだけ — 全体方針</h2>
+  <h2 style="background:var(--brown)">⚡ 方針 — これだけ守ればOK</h2>
   <div class="kv">
-    <div class="k"><b>作るもの</b>ネイル講座の動画教材 約50本（章単位）。7/30に4カメで収録済み。納期10/16</div>
-    <div class="k"><b>前半＝座学（TAKE04・05ほか）</b>Mihoさん<b>本人の音声を活かす</b>。画はテキスト・スライド＋本人カット。「テキスト＋本人の声」で構成する</div>
-    <div class="k"><b>後半＝実技（TAKE06〜12）</b>解説音声は<b>後日AIナレーションに差し替え</b>。現場の声はカット判断のガイド扱い</div>
-    <div class="k"><b>デザイン</b>映像事業部がテンプレ2案を制作 → 先方が選定 → 全編に展開。トンマナは先方スライド実測色</div>
+    <div class="k"><b>納品するもの</b>動画 <b style="font-size:16px">全7本</b>（PART単位）＋応用技術（位置づけ確認中）。納期10/16</div>
+    <div class="k"><b>座学（LS_1・LS_7）</b>Mihoさん<b>本人の音声</b>を活かして構成。テキスト・スライド＋本人カット</div>
+    <div class="k"><b>実技（LS_4〜6）</b>解説は<b>後日AI音声に差し替え</b>。現場の声はカット判断のガイド扱い</div>
   </div>
-  <div class="alert" style="margin-top:16px">
-    <b>🚫 実技パートで「しゃべっていない＝不要」と判断してカットしないでください。</b><br>
-    実技は<b>無音の作業シーンこそ見せ場</b>です（あとからAIナレーションが乗ります）。カットの基準は「音声」ではなく<b>「工程が映っているか」</b>。手元の作業が続いている限り残すのが原則です。
-  </div>
+  <div class="alert"><b>🚫 実技で「しゃべっていない＝不要」とカットしないでください。</b>無音の作業シーンこそ見せ場（あとでAI音声が乗ります）。カット基準は音声ではなく<b>「工程が映っているか」</b>。</div>
 </section>
 
-<!-- ================= 編集担当 ================= -->
-<section id="edit">
-  <h2 style="background:var(--edit)">🎬 編集担当のやること<span class="who">— 仮編集（カット）を最優先で進めてください</span></h2>
-
-  <div class="step">
-    <div class="head"><span class="no">0</span><h4>受け取るもの（パッケージの中身）</h4></div>
-    <div class="body">
-      <div class="cell"><b>素材</b>SSD「SSD_MihoNail」（4カメ・4K59.94p・HEVC）。フォルダA〜D＝カメラ別</div>
-      <div class="cell"><b>プロジェクト</b>Premiereプロジェクト（.prproj）— <b>TAKEごとに音声同期済みのマルチカメラソースシーケンス</b>とビンを整理した状態でお渡しします（下の「準備側チェックリスト」参照）。補助として、内容マーカー128個入りのXML（<code>MihoNails_素材テイク別_マーカー付き.xml</code>）も同梱</div>
-      <div class="cell"><b>指示</b>このページ＋納品一覧CSV。デザインテンプレは映像事業部から後日（それまで仮テロップでOK）</div>
-    </div>
+<section id="pkg">
+  <h2 style="background:var(--edit)">📦 編集者に渡すパッケージ</h2>
+  <div class="kv">
+    <div class="k"><b>① SSD「SSD_MihoNail」</b>素材本体（4カメ・4K 59.94p・HEVC）</div>
+    <div class="k"><b>② 同期済みプロジェクト</b><code>MihoNails_同期済みシーケンス.xml</code> — <b>全テイクの4カメを音声解析で同期配置済み</b>（実測精度±1フレーム・検証済み）。シーケンス <code>SYNC_TAKE04</code>〜<code>13</code> と内容マーカー入り。<b>Premiereで読み込み→保存すれば .prproj になります</b>（SSDマウント後に読み込むとリンク自動）</div>
+    <div class="k"><b>③ このページ</b>何をどう編集するかは下の「動画7本」と「進め方」だけ見ればOK</div>
   </div>
+  <p style="font-size:12px;color:var(--sub);margin-top:8px">※ 各シーケンスは V1〜V4=A/B/C/Dカメ・音声=Bカメ（ピンマイク）配置済み。マルチカム表示にしたい場合は全トラックをネスト→「マルチカメラ→有効」。そのままトラック切替で編集しても構いません。</p>
+</section>
 
-  <div class="step">
-    <div class="head"><span class="no">1</span><h4>座学ブロックの仮編集 — 最初にこれ（今すぐ完成まで行けます）</h4></div>
-    <div class="body">
-      <div class="cell"><b>使う素材</b>マルチカムシーケンス <code>TAKE04</code>（1-1〜1-6のトーク・67分）と <code>TAKE05</code>（全体ED・5分）。区切りはBカメクリップのマーカー参照</div>
-      <div class="cell"><b>やること</b><ul class="p"><li>章ごと（1-1／1-2／1-3／1-4／ED）に切り出す</li><li>言い直し・NG・スタッフの声を除去し、<b>本人音声のベスト繋ぎ</b>を作る（⚠マーカーがNG位置）</li><li>アングルは2カメ（B寄り・D引き）を話の切れ目で切替</li></ul></div>
-      <div class="cell"><b>やらないこと</b>テロップ・図解の作り込み（テンプレ待ち）。1-5・1-6はAI音声方針のため保留でOK<br><b style="margin-top:8px">提出</b>この5本の粗編ができた時点で一度共有→確認後に実技へ</div>
-    </div>
+<section id="videos">
+  <h2 style="background:var(--brown)">📋 納品する動画（全7本）</h2>
+  <div class="vid">
+  <div class="vhead">
+    <span class="vno">1</span>
+    <div><h3>LS_1_はじめに（LaShadeとは）.mp4</h3>
+    <p class="vmeta">チャプター6個 ｜ 主素材: <b>TAKE04</b> ｜ <span class="tag" style="background:#6d5440;color:#fff">本人音声</span> ｜ 1-1〜1-4は今すぐ編集可。1-5/1-6はスライド待ち</p></div>
   </div>
-
-  <div class="step">
-    <div class="head"><span class="no">2</span><h4>実技ブロックの仮編集（TAKE06〜12）</h4></div>
-    <div class="body">
-      <div class="cell"><b>使う素材</b>マルチカムシーケンス <code>TAKE06</code>〜<code>TAKE12</code>（すべて4カメ）。章との対応・イン/アウト点は下の納品一覧の「使う素材」列</div>
-      <div class="cell"><b>やること</b><ul class="p"><li>納品一覧の章ごとに、指定タイムコード範囲を切り出して工程順に並べる</li><li>NGテイク（⚠マーカー・言い直し・段取り相談）を除去</li><li>寄り（B）と引き・別角（A/C/D）を工程の見やすさで切替</li></ul></div>
-      <div class="cell"><b>⚠ 絶対ルール</b><ul class="p"><li><b>無音の作業シーンをカットしない</b>（見せ場。あとでAI音声が乗る）</li><li>現場の会話音声は「どこがOKテイクか」のガイドとしてだけ使う</li><li>尺が長くても、工程が映っている限り残す（詰めるのはナレーション確定後）</li></ul></div>
-    </div>
-  </div>
-
-  <div class="step">
-    <div class="head"><span class="no">3</span><h4>デザイン適用（テンプレ到着後）</h4></div>
-    <div class="body">
-      <div class="cell"><b>使う素材</b>映像事業部制作の .mogrt 4種（オープニング／目次／Miho's Point／◯×・矢印）</div>
-      <div class="cell"><b>やること</b>各章にオープニング＋目次を付け、要点にMiho's Point、実技の判定箇所に◯×・矢印を同期配置</div>
-      <div class="cell"><b>色</b><span class="sw" style="background:#603826"></span>#603826 <span class="sw" style="background:#EBDFD5"></span>#EBDFD5 <span class="sw" style="background:#E2D1C1"></span>#E2D1C1 <span class="sw" style="background:#B7937B"></span>#B7937B ／ <b>BカメはLog収録→Rec.709 LUT必須</b></div>
-    </div>
-  </div>
-
-  <details>
-    <summary>📦 準備側チェックリスト（編集者に渡すprprojを作る人向け・社内用）</summary>
-    <div>
-      <ol class="p" style="margin-left:1.2em">
-        <li>Premiereで新規プロジェクト <code>MihoNails_LaShade_v1.prproj</code>（シーケンス設定 3840×2160・59.94p）</li>
-        <li><code>MihoNails_素材テイク別_マーカー付き.xml</code> を読み込み（SSDをマウントしてから。ビンとマーカーが立ち上がる）</li>
-        <li>TAKE01〜13の各ビンで全クリップ選択 →「マルチカメラソースシーケンスを作成」→ 同期は<b>オーディオ</b> → 名前は <code>MC_TAKE06</code> 形式</li>
-        <li>同期結果を1テイクずつ再生確認（頭ズレは数秒〜1分。ズレたら手動微調整）</li>
-        <li>ビン構成を「01_マルチカム／02_元素材／03_シーケンス」に整理 → 保存してSSDごと引き渡し</li>
-      </ol>
-      <p style="font-size:12px;color:var(--sub);margin-top:8px">※ 音声の正はBカメ（ピンマイク）。同期に失敗するテイクはSony XML（各カメラフォルダ内）のタイムコードを併用。</p>
-    </div>
+  <details><summary>チャプター内訳（6）と使う素材のタイムコード</summary>
+    <div class="tablewrap"><table>
+      <tr><th>CH</th><th>チャプター名</th><th>使う素材（TAKE＋タイムコード）</th><th>状態</th></tr>
+      <tr><td class='c'>1-1</td><td>MihoがLaShadeを作った理由</td><td class='s'>TAKE04(C0004) 0:00:22〜0:04:05</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>1-2</td><td>ウェルネスネイルとは</td><td class='s'>TAKE04(C0004) 0:04:07〜0:17:09</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>1-3</td><td>ネイル業界の現状と課題</td><td class='s'>TAKE04(C0004) 0:17:13〜0:25:54</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>1-4</td><td>LaShadeが目指す未来</td><td class='s'>TAKE04(C0004) 0:25:58〜0:31:21</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>1-5</td><td>LaShadeのMission・Vision</td><td class='s'>スライド支給素材＋AI音声。参考: TAKE04(C0004) 0:32:56〜1:03:01</td><td class='c' style='color:#a8823f;font-weight:700;white-space:nowrap'>スライド待ち</td></tr><tr><td class='c'>1-6</td><td>LaShadeブランド理念まとめ</td><td class='s'>スライド支給素材＋AI音声。参考: TAKE04(C0004) 1:03:09〜1:07:28</td><td class='c' style='color:#a8823f;font-weight:700;white-space:nowrap'>スライド待ち</td></tr>
+    </table></div>
   </details>
+</div><div class="vid">
+  <div class="vhead">
+    <span class="vno">2</span>
+    <div><h3>LS_2_技術理論.mp4</h3>
+    <p class="vmeta">チャプター2個 ｜ 主素材: <b>（スライド）</b> ｜ <span class="tag" style="background:#a8823f;color:#fff">AI音声</span> ｜ スライド支給待ち。補助映像はTAKE06</p></div>
+  </div>
+  <details><summary>チャプター内訳（2）と使う素材のタイムコード</summary>
+    <div class="tablewrap"><table>
+      <tr><th>CH</th><th>チャプター名</th><th>使う素材（TAKE＋タイムコード）</th><th>状態</th></tr>
+      <tr><td class='c'>2-1</td><td>テザーロック技術とは</td><td class='s'>スライド支給素材＋AI音声。補助画: TAKE06(C0006) 0:20:08〜0:33:04</td><td class='c' style='color:#a8823f;font-weight:700;white-space:nowrap'>スライド待ち</td></tr><tr><td class='c'>2-2</td><td>吸盤理論と密着の考え方</td><td class='s'>スライド支給素材＋AI音声。補助画: TAKE06(C0006) 0:33:05〜0:40:46</td><td class='c' style='color:#a8823f;font-weight:700;white-space:nowrap'>スライド待ち</td></tr>
+    </table></div>
+  </details>
+</div><div class="vid">
+  <div class="vhead">
+    <span class="vno">3</span>
+    <div><h3>LS_3_製品の役割.mp4</h3>
+    <p class="vmeta">チャプター7個 ｜ 主素材: <b>（スライド）</b> ｜ <span class="tag" style="background:#a8823f;color:#fff">AI音声</span> ｜ スライド支給待ち。物撮りはTAKE13</p></div>
+  </div>
+  <details><summary>チャプター内訳（7）と使う素材のタイムコード</summary>
+    <div class="tablewrap"><table>
+      <tr><th>CH</th><th>チャプター名</th><th>使う素材（TAKE＋タイムコード）</th><th>状態</th></tr>
+      <tr><td class='c'>3-1</td><td>Removable Gelの役割</td><td class='s'>スライド支給素材＋AI音声。補助画: TAKE06(C0006) 0:33:05〜0:40:46</td><td class='c' style='color:#a8823f;font-weight:700;white-space:nowrap'>スライド待ち</td></tr><tr><td class='c'>3-2</td><td>Tip Stickの役割</td><td class='s'>スライド支給素材＋AI音声。補助画: TAKE06(C0006) 0:20:08〜0:33:04</td><td class='c' style='color:#a8823f;font-weight:700;white-space:nowrap'>スライド待ち</td></tr><tr><td class='c'>3-3</td><td>Top Gelの役割</td><td class='s'>スライド支給素材＋AI音声。補助画: TAKE06(C0006) 0:53:29〜0:57:34</td><td class='c' style='color:#a8823f;font-weight:700;white-space:nowrap'>スライド待ち</td></tr><tr><td class='c'>3-4</td><td>Slide Cureの役割</td><td class='s'>スライド支給素材＋AI音声。補助画: TAKE07(C0007) 0:02:13〜0:07:32</td><td class='c' style='color:#a8823f;font-weight:700;white-space:nowrap'>スライド待ち</td></tr><tr><td class='c'>3-5</td><td>ジェルリムーバルスパチュラの役割</td><td class='s'>スライド支給素材＋AI音声。補助画: TAKE07(C0007) 0:03:55〜0:07:32</td><td class='c' style='color:#a8823f;font-weight:700;white-space:nowrap'>スライド待ち</td></tr><tr><td class='c'>3-6</td><td>LaShade PLEXの役割</td><td class='s'>スライド支給素材＋AI音声。補助画: TAKE06(C0006) 0:15:37〜0:20:07</td><td class='c' style='color:#a8823f;font-weight:700;white-space:nowrap'>スライド待ち</td></tr><tr><td class='c'>3-7</td><td>商品ごとの材料費や使用量など</td><td class='s'>スライド支給素材＋AI音声</td><td class='c' style='color:#a8823f;font-weight:700;white-space:nowrap'>スライド待ち</td></tr>
+    </table></div>
+  </details>
+</div><div class="vid">
+  <div class="vhead">
+    <span class="vno">4</span>
+    <div><h3>LS_4_施術手順.mp4</h3>
+    <p class="vmeta">チャプター21個 ｜ 主素材: <b>TAKE06〜10</b> ｜ <span class="tag" style="background:#a8823f;color:#fff">AI音声</span> ｜ 仮編集いますぐ可（無音シーン残す）</p></div>
+  </div>
+  <details><summary>チャプター内訳（21）と使う素材のタイムコード</summary>
+    <div class="tablewrap"><table>
+      <tr><th>CH</th><th>チャプター名</th><th>使う素材（TAKE＋タイムコード）</th><th>状態</th></tr>
+      <tr><td class='c'>4-1</td><td>カウンセリングメソッド</td><td class='s'>スライド支給素材＋AI音声</td><td class='c' style='color:#a8823f;font-weight:700;white-space:nowrap'>スライド待ち</td></tr><tr><td class='c'>4-2</td><td>プレパレーション標準手順</td><td class='s'>TAKE06(C0006) 0:03:59〜0:14:04＋TAKE08(C0008) 0:00:56〜0:04:01</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>4-3</td><td>ルーススキン処理</td><td class='s'>TAKE06(C0006) 0:03:59〜0:06:17＋TAKE08(C0008) 0:00:56〜0:04:01</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>4-4</td><td>爪表面の状態を均一に整える理由</td><td class='s'>TAKE06(C0006) 0:06:18〜0:14:04＋TAKE09(C0009) 0:13:57〜0:16:53</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>4-5</td><td>水分・油分除去①</td><td class='s'>TAKE06(C0006) 0:14:05〜0:15:36</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>4-6</td><td>PLEXの擦り込み方法</td><td class='s'>TAKE06(C0006) 0:15:37〜0:18:36</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>4-7</td><td>水分・油分除去②</td><td class='s'>TAKE06(C0006) 0:18:37〜0:20:07</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>4-8</td><td>Tip Stick（テザーロック）の塗布基準</td><td class='s'>TAKE06(C0006) 0:20:08〜0:33:04＋TAKE09(C0009) 0:01:15〜0:13:57</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>4-9</td><td>リムーバブルジェル塗布の原則</td><td class='s'>TAKE06(C0006) 0:33:05〜0:40:46</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>4-10</td><td>先端1mm空ける理由</td><td class='s'>TAKE06(C0006) 0:33:05〜0:38:49＋TAKE09(C0009) 0:24:39〜0:30:26</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>4-11</td><td>擦り込まない理由</td><td class='s'>TAKE09(C0009) 0:16:53〜0:17:54＋TAKE06(C0006) 0:38:16〜0:40:46</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>4-12</td><td>適正塗布量とは</td><td class='s'>TAKE09(C0009) 0:01:15〜0:13:57、0:17:54〜0:22:54</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>4-13</td><td>コアフォーム活用法</td><td class='s'>TAKE06(C0006) 0:40:47〜0:49:02＋TAKE09(C0009) 0:39:31〜0:47:41</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>4-14</td><td>カラーやアートから仕上げまで</td><td class='s'>TAKE06(C0006) 0:49:03〜1:01:44</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>4-15</td><td>爪のコンディション別塗布方法</td><td class='s'>TAKE08(C0008) 0:11:58〜0:30:47＋TAKE09(C0009) 0:39:31〜0:47:41</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>4-16</td><td>爪の短い方やプレパのポイント</td><td class='s'>TAKE06(C0006) 0:06:18〜0:14:04＋TAKE09(C0009) 0:01:15〜0:13:57</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>4-17</td><td>硬化時の注意点</td><td class='s'>TAKE06(C0006) 0:30:53〜0:33:04、0:55:39〜0:57:20＋TAKE10(C0010) 0:10:32〜0:12:24</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>4-18</td><td>オフの基本手順</td><td class='s'>TAKE07(C0007) 0:00:00〜0:13:45</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>4-19</td><td>セルフオフについて</td><td class='s'>章固有素材なし。代用候補: TAKE07(C0007) 0:00:00〜0:13:45</td><td class='c' style='color:#b04a3a;font-weight:700;white-space:nowrap'>未収録</td></tr><tr><td class='c'>4-20</td><td>他社製品の活用について</td><td class='s'>TAKE08(C0008) 0:05:11〜0:30:47</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>4-21</td><td>よくあるFAQ</td><td class='s'>スライド支給素材＋AI音声。補助画: C0009〜C0010</td><td class='c' style='color:#a8823f;font-weight:700;white-space:nowrap'>スライド待ち</td></tr>
+    </table></div>
+  </details>
+</div><div class="vid">
+  <div class="vhead">
+    <span class="vno">5</span>
+    <div><h3>LS_5_実技.mp4</h3>
+    <p class="vmeta">チャプター5個 ｜ 主素材: <b>TAKE06〜08</b> ｜ <span class="tag" style="background:#a8823f;color:#fff">AI音声</span> ｜ 仮編集いますぐ可（無音シーン残す）</p></div>
+  </div>
+  <details><summary>チャプター内訳（5）と使う素材のタイムコード</summary>
+    <div class="tablewrap"><table>
+      <tr><th>CH</th><th>チャプター名</th><th>使う素材（TAKE＋タイムコード）</th><th>状態</th></tr>
+      <tr><td class='c'>5-1</td><td>（タイトル未記入）</td><td class='s'>候補: TAKE06(C0006) 0:03:59〜1:01:44</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>5-2</td><td>ジェルオフ</td><td class='s'>TAKE07(C0007) 0:00:00〜0:13:45</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>5-3</td><td>コンディション1の塗布方法</td><td class='s'>不明。候補: TAKE08(C0008) 0:11:58〜0:30:47／TAKE09(C0009) 0:39:31〜0:47:41</td><td class='c' style='color:#b04a3a;font-weight:700;white-space:nowrap'>要再収録</td></tr><tr><td class='c'>5-4</td><td>コンディション2の塗布方法</td><td class='s'>不明。候補: TAKE08(C0008) 0:11:58〜0:30:47／TAKE09(C0009) 0:39:31〜0:47:41</td><td class='c' style='color:#b04a3a;font-weight:700;white-space:nowrap'>要再収録</td></tr><tr><td class='c'>5-5</td><td>施術直後のオフ方法</td><td class='s'>TAKE07(C0007) 0:00:00〜0:13:45</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr>
+    </table></div>
+  </details>
+</div><div class="vid">
+  <div class="vhead">
+    <span class="vno">6</span>
+    <div><h3>LS_6_トラブルシューティング.mp4</h3>
+    <p class="vmeta">チャプター9個 ｜ 主素材: <b>TAKE09・10</b> ｜ <span class="tag" style="background:#a8823f;color:#fff">AI音声</span> ｜ 仮編集いますぐ可（無音シーン残す）</p></div>
+  </div>
+  <details><summary>チャプター内訳（9）と使う素材のタイムコード</summary>
+    <div class="tablewrap"><table>
+      <tr><th>CH</th><th>チャプター名</th><th>使う素材（TAKE＋タイムコード）</th><th>状態</th></tr>
+      <tr><td class='c'>6-1</td><td>粘着が残る原因と対策</td><td class='s'>TAKE09(C0009) 0:13:57〜0:24:39＋TAKE10(C0010) 0:09:09〜0:10:32、0:12:50〜0:14:18</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>6-2</td><td>先端が欠ける原因と対策</td><td class='s'>TAKE09(C0009) 0:01:15〜0:13:57、0:24:39〜0:39:31、0:47:41〜0:49:17＋C0010 </td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>6-3</td><td>リフトする原因と対策</td><td class='s'>TAKE09(C0009) 0:13:57〜0:22:54＋TAKE10(C0010) 0:04:44〜0:07:09</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>6-4</td><td>周囲が黒ずむ原因と対策</td><td class='s'>TAKE09(C0009) 0:30:52〜0:31:47＋TAKE10(C0010) 0:01:58〜0:07:09</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>6-5</td><td>ジェルがズレる原因と対策</td><td class='s'>TAKE09(C0009) 0:17:54〜0:22:54＋TAKE10(C0010) 0:10:32〜0:12:24</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>6-6</td><td>トップが曇る原因と対策</td><td class='s'>TAKE10(C0010) 0:09:09〜0:10:32</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>6-7</td><td>薄い爪への対応</td><td class='s'>TAKE08(C0008) 0:11:58〜0:16:47</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>6-8</td><td>フィルイン対応</td><td class='s'>TAKE08(C0008) 0:05:11〜0:30:47</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr><tr><td class='c'>6-9</td><td>相性判断と事前説明</td><td class='s'>スライド支給素材＋AI音声</td><td class='c' style='color:#a8823f;font-weight:700;white-space:nowrap'>スライド待ち</td></tr>
+    </table></div>
+  </details>
+</div><div class="vid">
+  <div class="vhead">
+    <span class="vno">7</span>
+    <div><h3>LS_7_全体エンディング.mp4</h3>
+    <p class="vmeta">チャプター1個 ｜ 主素材: <b>TAKE05</b> ｜ <span class="tag" style="background:#6d5440;color:#fff">本人音声</span> ｜ 今すぐ編集可</p></div>
+  </div>
+  <details><summary>チャプター内訳（1）と使う素材のタイムコード</summary>
+    <div class="tablewrap"><table>
+      <tr><th>CH</th><th>チャプター名</th><th>使う素材（TAKE＋タイムコード）</th><th>状態</th></tr>
+      <tr><td class='c'>ED</td><td>全体エンディング</td><td class='s'>TAKE05（B/C0005 0:00:20〜0:04:22）</td><td class='c' style='color:#4a7a4a;font-weight:700;white-space:nowrap'>収録済み</td></tr>
+    </table></div>
+  </details>
+</div>
+  <div class="vid"><div class="vhead"><span class="vno">＋</span><div><h3>（別枠）応用技術 — 亀裂リペア・エクステ</h3>
+  <p class="vmeta">主素材: <b>SYNC_TAKE11・12</b> ｜ 本講座内か別セミナーかを先方確認中。素材は収録済みなので仮編集は可</p></div></div></div>
 </section>
 
-<!-- ================= 素材制作 ================= -->
+<section id="flow">
+  <h2 style="background:var(--edit)">🎬 編集の進め方（この順で）</h2>
+  <div class="step"><span class="n">1</span><div><b class="t">LS_1の1-1〜1-4 ＋ LS_7 の粗編（今すぐ完成まで行けます）</b>
+  SYNC_TAKE04をチャプター内訳のタイムコードで章ごとに切り出し→言い直し・スタッフ声を除去して<b>本人音声のベスト繋ぎ</b>を作る。⚠マーカーがNG位置。<b>できた時点で一度提出</b>（ここで方向を確認します）</div></div>
+  <div class="step"><span class="n">2</span><div><b class="t">実技 LS_4〜6 の仮編集</b>
+  各チャプターの指定範囲を切り出して工程順に並べ、NGテイクを除去。<b>無音の作業シーンは残す</b>。寄り（B）と引き・別角（A/C/D）は見やすさで切替。尺を詰めるのはAIナレーション確定後</div></div>
+  <div class="step"><span class="n">3</span><div><b class="t">デザイン適用（テンプレ到着後）</b>
+  各本にオープニング・目次を付け、要点にMiho's Point、判定箇所に◯×・矢印を同期配置。LS_2・LS_3はスライド支給後に組み立て</div></div>
+</section>
+
 <section id="design">
-  <h2 style="background:var(--design)">🎨 素材制作のやること<span class="who">— 映像事業部｜テンプレ2パターン（太郎流方式）</span></h2>
-  <p style="font-size:13px;color:var(--sub)">山口太郎さんのときと同じ進め方です: <b>2パターン制作 → 先方が選定 → 選ばれた案を全編に展開</b>。トンマナの基準は<b>先方支給の認定セミナースライド</b>（下の実測色）。デザインの解釈はお任せします。</p>
-
-  <div class="step">
-    <div class="head"><span class="no">1</span><h4>オープニング（章扉）</h4></div>
-    <div class="body">
-      <div class="cell"><b>用途</b>各動画の冒頭。AI音声の導入ナレーション（5〜10秒）に重なる</div>
-      <div class="cell"><b>差し替えテキスト</b>PART番号／章タイトル／サブコピー の3つ</div>
-      <div class="cell"><b>参考</b><a href="tone.html">tone.html</a> の A-1／B-1。静止でも軽いモーションでも可</div>
-    </div>
-  </div>
-  <div class="step">
-    <div class="head"><span class="no">2</span><h4>目次（この動画で学ぶこと）</h4></div>
-    <div class="body">
-      <div class="cell"><b>用途</b>オープニング直後に全体像を提示（例: 甘皮ケアの4STEP）</div>
-      <div class="cell"><b>差し替え</b>項目2〜4個で可変。テキスト差し替えだけで50本に流用できる作りで</div>
-      <div class="cell"><b>参考</b>tone.html の A-2／B-2</div>
-    </div>
-  </div>
-  <div class="step">
-    <div class="head"><span class="no">3</span><h4>ポイントテロップ「Miho's Point」</h4></div>
-    <div class="body">
-      <div class="cell"><b>用途</b>要点の強調。実技の4K手元映像の上に載る（可読性最優先）</div>
-      <div class="cell"><b>差し替え</b>本文テキスト（1〜2行）。名称「Miho's Point」はこのまま使用</div>
-      <div class="cell"><b>動き</b>表示イン／アウトのアニメーション付き。参考: tone.html A-3／B-3</div>
-    </div>
-  </div>
-  <div class="step">
-    <div class="head"><span class="no">4</span><h4>Mihoさんのジェスチャー用テロップ・アニメーション</h4></div>
-    <div class="body">
-      <div class="cell"><b>(a) ◯・×</b>実技中の判定に同期して出すスタンプ。ポンと出るアニメ付き。機能色（◯=グリーン系／×=テラコッタ系）想定だが色はお任せ</div>
-      <div class="cell"><b>(b) 矢印 4方向</b>左上・右上・右下・左下。注目箇所を指す。<b>ネイルの細部を指すので先端が細く上品に</b>。出現アニメ付き</div>
-      <div class="cell"><b>参考</b>tone.html の A-4/A-5（◯×比較・ワイプ）。使い方イメージは編集Step2参照</div>
-    </div>
-  </div>
-
-  <div class="kv" style="margin-top:16px">
-    <div class="k"><b>トンマナ（実測）</b><span class="sw" style="background:#603826"></span>#603826 文字・見出し（スライド全編）／<span class="sw" style="background:#EBDFD5"></span>#EBDFD5 地色／<span class="sw" style="background:#FCF8F7"></span>#FCF8F7 紙白／<span class="sw" style="background:#E2D1C1"></span>#E2D1C1・<span class="sw" style="background:#B7937B"></span>#B7937B（製品資料）。<b>この色ファミリーは厳守</b></div>
-    <div class="k"><b>参照ファイル</b>認定セミナースライド115枚pptx・ロゴai・製品PDF: <code>04_アップロード/ロゴ、撮影イメージ/Prorium様/</code>。最新スライドが届き次第、色味を最終合わせ</div>
-    <div class="k"><b>納品形式</b>.mogrt 推奨（またはアルファ付き動画／レイヤーPSD＋指定書）。4K 59.94p。テキスト差し替え前提</div>
-    <div class="k"><b>期日</b>初案（2案の方向性: オープニング＋Miho's Point各1枚）<b>8/17(月)ごろ</b> → 先方選定後にフルセット展開</div>
-  </div>
-</section>
-
-<!-- ================= テイク対応表 ================= -->
-<section id="take">
-  <h2 style="background:var(--gold)">📼 テイク対応表 — 素材の正はこれ</h2>
-  <div class="alert">
-    <b>ファイル番号はカメラ間で対応していません。</b>同じ「C0004.MP4」でもAカメとBカメは別の収録です（A・Cは午後から別の切り方で連続収録）。必ずこの表（＝プロジェクトのビン構成）で判断してください。
-  </div>
+  <h2 style="background:var(--design)">🎨 素材制作（映像事業部）— テンプレ2パターン（太郎流方式）</h2>
+  <p style="font-size:12.5px;color:var(--sub)">2パターン制作 → 先方選定 → 全編展開。トンマナ基準は<b>先方スライド実測色</b>。デザイン解釈はお任せ。参考ラフ: <a href="tone.html">tone.html</a></p>
   <div class="tablewrap"><table>
-    <tr><th>テイク（ビン名）</th><th>内容</th><th>対応するA・Cカメ</th><th>カメラ数</th><th>区分</th></tr>
-    <tr><td class='c'><b>TAKE01〜03</b></td><td>カメラテスト・リハ（本番では使わない）</td><td class='s'>—</td><td class='c'>2（B・D）</td><td class='c'>座学</td></tr><tr><td class='c'><b>TAKE04</b></td><td>本人トーク 1-1〜1-6（67分）</td><td class='s'>なし（B・Dのみで完結）</td><td class='c'>2（B・D）</td><td class='c'>座学</td></tr><tr><td class='c'><b>TAKE05</b></td><td>全体エンディング</td><td class='s'>なし（B・Dのみで完結）</td><td class='c'>2（B・D）</td><td class='c'>座学</td></tr><tr><td class='c'><b>TAKE06</b></td><td>甘皮ケア〜基本実技（62分）</td><td class='s'>A/C0001・C/C0001</td><td class='c'>4</td><td class='c'>実技</td></tr><tr><td class='c'><b>TAKE07</b></td><td>簡単オフ</td><td class='s'>A/C0002・C/C0002</td><td class='c'>4</td><td class='c'>実技</td></tr><tr><td class='c'><b>TAKE08</b></td><td>マシン・フィルイン</td><td class='s'>A/C0003・C/C0003</td><td class='c'>4</td><td class='c'>実技</td></tr><tr><td class='c'><b>TAKE09</b></td><td>塗布量比較・トラブル（49分）</td><td class='s'>A/C0004・C/C0004</td><td class='c'>4</td><td class='c'>実技</td></tr><tr><td class='c'><b>TAKE10</b></td><td>硬化不良・拭き取りNG</td><td class='s'>A/C0005・C/C0005</td><td class='c'>4</td><td class='c'>実技</td></tr><tr><td class='c'><b>TAKE11</b></td><td>亀裂リペア2種</td><td class='s'>A/C0006・C/C0006</td><td class='c'>4</td><td class='c'>実技</td></tr><tr><td class='c'><b>TAKE12</b></td><td>エクステ チップ/フォーム（50分）</td><td class='s'>A/C0007・C/C0007</td><td class='c'>4</td><td class='c'>実技</td></tr><tr><td class='c'><b>TAKE13</b></td><td>物撮り 白バック</td><td class='s'>なし（B・Dのみ）</td><td class='c'>2（B・D）</td><td class='c'>実技</td></tr><tr><td class='c'><b>TAKE14</b></td><td>10秒の断片（D/C0014）</td><td class='s'>—</td><td class='c'>1（D）</td><td class='c'>使わない</td></tr>
+    <tr><th>素材</th><th>用途</th><th>差し替え・動き</th></tr>
+    <tr><td class="c"><b>1. オープニング</b></td><td>各本の冒頭章扉。AI導入ナレ（5〜10秒）に重なる</td><td class="s">PART番号／タイトル／サブコピー。静止 or 軽いモーション</td></tr>
+    <tr><td class="c"><b>2. 目次</b></td><td>「この動画で学ぶこと」を冒頭提示</td><td class="s">項目2〜4個で可変。全編流用できる作りで</td></tr>
+    <tr><td class="c"><b>3. ポイントテロップ</b></td><td>要点強調「Miho's Point」（名称固定）。4K手元映像の上</td><td class="s">本文1〜2行。イン/アウトのアニメ付き。可読性最優先</td></tr>
+    <tr><td class="c"><b>4. ジェスチャー用</b></td><td>Mihoさんの判定・指差しに同期</td><td class="s">(a) ◯×スタンプ（ポンと出る）／(b) 矢印4方向=左上・右上・右下・左下（ネイル細部を指すので先端は細く上品に）</td></tr>
   </table></div>
-  <p style="margin-top:10px;font-size:13px"><b>座学（本人音声）＝2カメ／実技（AI音声予定）＝4カメ</b>です。</p>
+  <div class="kv" style="margin-top:10px">
+    <div class="k"><b>トンマナ（実測・厳守）</b><span class="sw" style="background:#603826"></span>#603826 <span class="sw" style="background:#EBDFD5"></span>#EBDFD5 <span class="sw" style="background:#FCF8F7"></span>#FCF8F7 <span class="sw" style="background:#E2D1C1"></span>#E2D1C1 <span class="sw" style="background:#B7937B"></span>#B7937B</div>
+    <div class="k"><b>参照</b>認定セミナースライド115枚pptx・ロゴai・製品PDF: <code>04_アップロード/ロゴ、撮影イメージ/Prorium様/</code></div>
+    <div class="k"><b>納品・期日</b>.mogrt推奨（4K 59.94p・テキスト差し替え前提）。初案（OP＋Miho's Point各1枚×2案）<b>8/17ごろ</b></div>
+  </div>
 </section>
 
-<!-- ================= 納品一覧 ================= -->
-<section id="list">
-  <h2 style="background:var(--brown)">📋 納品一覧（章単位・52行）</h2>
-  <div class="alert" style="background:#faf6ec;border-color:#a8823f;border-left-color:#a8823f">
-    <b style="color:#6d5440">動画の本数（納品単位）は2案あり、最終確定前です。</b>
-    ① 章単位＝約50本（下表の行ごと）／② PART単位＝約8本（グループ行ごとに結合）。台本のOP/EDは両対応で用意済み。
-    → <b>編集は章単位で粗編</b>を作ってください。どちらに確定しても「単独書き出し」か「OP/ED差し替えて連結」で対応できます。
-  </div>
-  <div class="card" style="margin-bottom:2px">
-    <b style="color:var(--brown)">素材欄の読み方</b>：<code>TAKE06(C0006) 0:03:59〜0:14:04</code> ＝ マルチカムシーケンス<b>「TAKE06」</b>の <b>3分59秒〜14分04秒</b>。該当区間はBカメクリップにマーカー打刻済み。
-  </div>
-  <div class="tablewrap"><table>
-    <tr><th>No</th><th>納品ファイル名</th><th>タイトル</th><th>タイプ</th><th>状態</th><th>使う素材（TAKE）</th><th>備考</th></tr>
-    <tr><td colspan='7' class='grp'>PART0 冒頭説明（1-1〜1-6）｜座学｜主素材: TAKE04</td></tr><tr><td class='c'>01</td><td><code>LS_1-1_MihoがLaShadeを作った理由.mp4</code></td><td>MihoがLaShadeを作った理由</td><td class='c'><span class="tag" style="background:#6d5440;color:#fff">A 本人実写</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE04(C0004) 0:00:22〜0:04:05</td><td class='s'>冒頭名乗りなし。C0001〜3はテスト／NG。文単位で間詰め。</td></tr><tr><td class='c'>02</td><td><code>LS_1-2_ウェルネスネイルとは.mp4</code></td><td>ウェルネスネイルとは</td><td class='c'><span class="tag" style="background:#6d5440;color:#fff">A 本人実写</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE04(C0004) 0:04:07〜0:17:09</td><td class='s'>6要素は0:07:41以降の日本語版を採用。</td></tr><tr><td class='c'>03</td><td><code>LS_1-3_ネイル業界の現状と課題.mp4</code></td><td>ネイル業界の現状と課題</td><td class='c'><span class="tag" style="background:#6d5440;color:#fff">A 本人実写</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE04(C0004) 0:17:13〜0:25:54</td><td class='s'>0:17:30の「最新」は捨て、0:17:35以降へ接続。数値はスライド正本と再照合。</td></tr><tr><td class='c'>04</td><td><code>LS_1-4_LaShadeが目指す未来.mp4</code></td><td>LaShadeが目指す未来</td><td class='c'><span class="tag" style="background:#6d5440;color:#fff">A 本人実写</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE04(C0004) 0:25:58〜0:31:21</td><td class='s'>読み上げ感・言い直し多数。1:03:20以降は1-6候補で、1-4へ自動流用しない。</td></tr><tr><td class='c'>05</td><td><code>LS_1-5_LaShadeのMissionVision.mp4</code></td><td>LaShadeのMission・Vision</td><td class='c'><span class="tag" style="background:#c9a9a0;color:#fff">C スライド+AI音声</span></td><td class='c'><span style="color:#a8823f;font-weight:700">スライド待ち</span></td><td class='s'>スライド支給素材＋AI音声。参考: TAKE04(C0004) 0:32:56〜1:03:01</td><td class='s'>本人テイクは保険のみ。確定方針ではAI音声。</td></tr><tr><td class='c'>06</td><td><code>LS_1-6_LaShadeブランド理念まとめ.mp4</code></td><td>LaShadeブランド理念まとめ</td><td class='c'><span class="tag" style="background:#c9a9a0;color:#fff">C スライド+AI音声</span></td><td class='c'><span style="color:#a8823f;font-weight:700">スライド待ち</span></td><td class='s'>スライド支給素材＋AI音声。参考: TAKE04(C0004) 1:03:09〜1:07:28</td><td class='s'>章頭ラベルが音声にないため最終台本で確定。</td></tr><tr><td colspan='7' class='grp'>PART2 技術理論（2-1〜2-2）｜座学｜スライド待ち</td></tr><tr><td class='c'>07</td><td><code>LS_2-1_テザーロック技術とは.mp4</code></td><td>テザーロック技術とは</td><td class='c'><span class="tag" style="background:#c9a9a0;color:#fff">C スライド+AI音声</span></td><td class='c'><span style="color:#a8823f;font-weight:700">スライド待ち</span></td><td class='s'>スライド支給素材＋AI音声。補助画: TAKE06(C0006) 0:20:08〜0:33:04</td><td class='s'>理論主軸。実技寄りは補助のみ。</td></tr><tr><td class='c'>08</td><td><code>LS_2-2_吸盤理論と密着の考え方.mp4</code></td><td>吸盤理論と密着の考え方</td><td class='c'><span class="tag" style="background:#c9a9a0;color:#fff">C スライド+AI音声</span></td><td class='c'><span style="color:#a8823f;font-weight:700">スライド待ち</span></td><td class='s'>スライド支給素材＋AI音声。補助画: TAKE06(C0006) 0:33:05〜0:40:46</td><td class='s'>理論説明は撮影音声を使わない。</td></tr><tr><td colspan='7' class='grp'>PART3 製品の役割（3-1〜3-7）｜座学｜スライド待ち</td></tr><tr><td class='c'>09</td><td><code>LS_3-1_RemovableGelの役割.mp4</code></td><td>Removable Gelの役割</td><td class='c'><span class="tag" style="background:#c9a9a0;color:#fff">C スライド+AI音声</span></td><td class='c'><span style="color:#a8823f;font-weight:700">スライド待ち</span></td><td class='s'>スライド支給素材＋AI音声。補助画: TAKE06(C0006) 0:33:05〜0:40:46</td><td class='s'>製品単体の物撮り確認なし。</td></tr><tr><td class='c'>10</td><td><code>LS_3-2_TipStickの役割.mp4</code></td><td>Tip Stickの役割</td><td class='c'><span class="tag" style="background:#c9a9a0;color:#fff">C スライド+AI音声</span></td><td class='c'><span style="color:#a8823f;font-weight:700">スライド待ち</span></td><td class='s'>スライド支給素材＋AI音声。補助画: TAKE06(C0006) 0:20:08〜0:33:04</td><td class='s'>1/4量寄りは映像確認。</td></tr><tr><td class='c'>11</td><td><code>LS_3-3_TopGelの役割.mp4</code></td><td>Top Gelの役割</td><td class='c'><span class="tag" style="background:#c9a9a0;color:#fff">C スライド+AI音声</span></td><td class='c'><span style="color:#a8823f;font-weight:700">スライド待ち</span></td><td class='s'>スライド支給素材＋AI音声。補助画: TAKE06(C0006) 0:53:29〜0:57:34</td><td class='s'>製品単体の物撮り確認なし。</td></tr><tr><td class='c'>12</td><td><code>LS_3-4_SlideCureの役割.mp4</code></td><td>Slide Cureの役割</td><td class='c'><span class="tag" style="background:#c9a9a0;color:#fff">C スライド+AI音声</span></td><td class='c'><span style="color:#a8823f;font-weight:700">スライド待ち</span></td><td class='s'>スライド支給素材＋AI音声。補助画: TAKE07(C0007) 0:02:13〜0:07:32</td><td class='s'>正式名称「Slide Cure／Slide Care」の使い分けを確認。</td></tr><tr><td class='c'>13</td><td><code>LS_3-5_ジェルリムーバルスパチュラの役割.mp4</code></td><td>ジェルリムーバルスパチュラの役割</td><td class='c'><span class="tag" style="background:#c9a9a0;color:#fff">C スライド+AI音声</span></td><td class='c'><span style="color:#a8823f;font-weight:700">スライド待ち</span></td><td class='s'>スライド支給素材＋AI音声。補助画: TAKE07(C0007) 0:03:55〜0:07:32</td><td class='s'>製品単体の物撮り確認なし。</td></tr><tr><td class='c'>14</td><td><code>LS_3-6_LaShadePLEXの役割.mp4</code></td><td>LaShade PLEXの役割</td><td class='c'><span class="tag" style="background:#c9a9a0;color:#fff">C スライド+AI音声</span></td><td class='c'><span style="color:#a8823f;font-weight:700">スライド待ち</span></td><td class='s'>スライド支給素材＋AI音声。補助画: TAKE06(C0006) 0:15:37〜0:20:07</td><td class='s'>C0007終盤にも保湿画あり。</td></tr><tr><td class='c'>15</td><td><code>LS_3-7_商品ごとの材料費や使用量など.mp4</code></td><td>商品ごとの材料費や使用量など</td><td class='c'><span class="tag" style="background:#c9a9a0;color:#fff">C スライド+AI音声</span></td><td class='c'><span style="color:#a8823f;font-weight:700">スライド待ち</span></td><td class='s'>スライド支給素材＋AI音声</td><td class='s'>材料費・使用量の確定値は収録音声にない。最新表が必要。</td></tr><tr><td colspan='7' class='grp'>PART4 施術手順（4-1〜4-21）｜実技｜主素材: TAKE06〜10</td></tr><tr><td class='c'>16</td><td><code>LS_4-1_カウンセリングメソッド.mp4</code></td><td>カウンセリングメソッド</td><td class='c'><span class="tag" style="background:#c9a9a0;color:#fff">C スライド+AI音声</span></td><td class='c'><span style="color:#a8823f;font-weight:700">スライド待ち</span></td><td class='s'>スライド支給素材＋AI音声</td><td class='s'>カウンセリング実演は収録なし。</td></tr><tr><td class='c'>17</td><td><code>LS_4-2_プレパレーション標準手順.mp4</code></td><td>プレパレーション標準手順</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE06(C0006) 0:03:59〜0:14:04＋TAKE08(C0008) 0:00:56〜0:04:01</td><td class='s'>マシン差し込みは2カメ。</td></tr><tr><td class='c'>18</td><td><code>LS_4-3_ルーススキン処理.mp4</code></td><td>ルーススキン処理</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE06(C0006) 0:03:59〜0:06:17＋TAKE08(C0008) 0:00:56〜0:04:01</td><td class='s'>甘皮・ガーゼ・ニッパー、必要時マシン。</td></tr><tr><td class='c'>19</td><td><code>LS_4-4_爪表面の状態を均一に整える理由.mp4</code></td><td>爪表面の状態を均一に整える理由</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE06(C0006) 0:06:18〜0:14:04＋TAKE09(C0009) 0:13:57〜0:16:53</td><td class='s'>正常／深い傷・凸凹の比較。</td></tr><tr><td class='c'>20</td><td><code>LS_4-5_水分油分除去①.mp4</code></td><td>水分・油分除去①</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE06(C0006) 0:14:05〜0:15:36</td><td class='s'>現場音はガイド、AIナレーションを使用。</td></tr><tr><td class='c'>21</td><td><code>LS_4-6_PLEXの擦り込み方法.mp4</code></td><td>PLEXの擦り込み方法</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE06(C0006) 0:15:37〜0:18:36</td><td class='s'>10秒の見せ尺は実速度を誤認させないよう短縮可。</td></tr><tr><td class='c'>22</td><td><code>LS_4-7_水分油分除去②.mp4</code></td><td>水分・油分除去②</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE06(C0006) 0:18:37〜0:20:07</td><td class='s'>PLEX残りが浮きの原因というテロップ候補。</td></tr><tr><td class='c'>23</td><td><code>LS_4-8_TipStickの塗布基準.mp4</code></td><td>Tip Stick（テザーロック）の塗布基準</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE06(C0006) 0:20:08〜0:33:04＋TAKE09(C0009) 0:01:15〜0:13:57</td><td class='s'>1/4量寄り・ストレスポイント不足の明瞭さを確認。</td></tr><tr><td class='c'>24</td><td><code>LS_4-9_リムーバブルジェル塗布の原則.mp4</code></td><td>リムーバブルジェル塗布の原則</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE06(C0006) 0:33:05〜0:40:46</td><td class='s'>先端1mmを空け、ふわっと乗せる。</td></tr><tr><td class='c'>25</td><td><code>LS_4-10_先端1mm空ける理由.mp4</code></td><td>先端1mm空ける理由</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE06(C0006) 0:33:05〜0:38:49＋TAKE09(C0009) 0:24:39〜0:30:26</td><td class='s'>NG／OK比較あり。</td></tr><tr><td class='c'>26</td><td><code>LS_4-11_擦り込まない理由.mp4</code></td><td>擦り込まない理由</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE09(C0009) 0:16:53〜0:17:54＋TAKE06(C0006) 0:38:16〜0:40:46</td><td class='s'>C0009は意図的NG。</td></tr><tr><td class='c'>27</td><td><code>LS_4-12_適正塗布量とは.mp4</code></td><td>適正塗布量とは</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE09(C0009) 0:01:15〜0:13:57、0:17:54〜0:22:54</td><td class='s'>Tip StickとRemovable Gelの薄／厚／正常を分ける。</td></tr><tr><td class='c'>28</td><td><code>LS_4-13_コアフォーム活用法.mp4</code></td><td>コアフォーム活用法</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE06(C0006) 0:40:47〜0:49:02＋TAKE09(C0009) 0:39:31〜0:47:41</td><td class='s'>反り爪のフォルム補正を含む。</td></tr><tr><td class='c'>29</td><td><code>LS_4-14_カラーやアートから仕上げまで.mp4</code></td><td>カラーやアートから仕上げまで</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE06(C0006) 0:49:03〜1:01:44</td><td class='s'>カラー、Top、硬化、拭き取り、完成。</td></tr><tr><td class='c'>30</td><td><code>LS_4-15_爪のコンディション別塗布方法.mp4</code></td><td>爪のコンディション別塗布方法</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE08(C0008) 0:11:58〜0:30:47＋TAKE09(C0009) 0:39:31〜0:47:41</td><td class='s'>薄い爪・フィルイン・反り爪。分類名は台本で確定。</td></tr><tr><td class='c'>31</td><td><code>LS_4-16_爪の短い方やプレパのポイント.mp4</code></td><td>爪の短い方やプレパのポイント</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE06(C0006) 0:06:18〜0:14:04＋TAKE09(C0009) 0:01:15〜0:13:57</td><td class='s'>深爪はTip Stick幅2〜3mmという現場発言あり。</td></tr><tr><td class='c'>32</td><td><code>LS_4-17_硬化時の注意点.mp4</code></td><td>硬化時の注意点</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE06(C0006) 0:30:53〜0:33:04、0:55:39〜0:57:20＋TAKE10(C0010) 0:10:32〜0:12:24</td><td class='s'>ライト端・指曲がりNGと中央OK。</td></tr><tr><td class='c'>33</td><td><code>LS_4-18_オフの基本手順.mp4</code></td><td>オフの基本手順</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE07(C0007) 0:00:00〜0:13:45</td><td class='s'>ピンセットNGは未収録。</td></tr><tr><td class='c'>34</td><td><code>LS_4-19_セルフオフについて.mp4</code></td><td>セルフオフについて</td><td class='c'><span class="tag" style="background:#c9a9a0;color:#fff">C スライド+AI音声</span></td><td class='c'><span style="color:#b04a3a;font-weight:700">未収録</span></td><td class='s'>章固有素材なし。代用候補: TAKE07(C0007) 0:00:00〜0:13:45</td><td class='s'>お客様自身が行う画なし。スライド＋AIで代用するか、手元だけ再収録。</td></tr><tr><td class='c'>35</td><td><code>LS_4-20_他社製品の活用について.mp4</code></td><td>他社製品の活用について</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE08(C0008) 0:05:11〜0:30:47</td><td class='s'>従来ジェルを一層残すフィルイン例。一般論はAIで補足。</td></tr><tr><td class='c'>36</td><td><code>LS_4-21_よくあるFAQ.mp4</code></td><td>よくあるFAQ</td><td class='c'><span class="tag" style="background:#c9a9a0;color:#fff">C スライド+AI音声</span></td><td class='c'><span style="color:#a8823f;font-weight:700">スライド待ち</span></td><td class='s'>スライド支給素材＋AI音声。補助画: C0009〜C0010</td><td class='s'>トラブル映像を必要箇所に差し込む。</td></tr><tr><td colspan='7' class='grp'>PART5 実技（5-1〜5-5）｜実技｜主素材: TAKE06〜08</td></tr><tr><td class='c'>37</td><td><code>LS_5-1_.mp4</code></td><td>（タイトル未記入）</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>候補: TAKE06(C0006) 0:03:59〜1:01:44</td><td class='s'>C0006はジェルオン実技だが、正本の5-1タイトルは空欄で章対応の明示もない。先方確認必須。</td></tr><tr><td class='c'>38</td><td><code>LS_5-2_ジェルオフ.mp4</code></td><td>ジェルオフ</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE07(C0007) 0:00:00〜0:13:45</td><td class='s'>Slide Cureによる簡単オフ。</td></tr><tr><td class='c'>39</td><td><code>LS_5-3_コンディション1の塗布方法.mp4</code></td><td>コンディション1の塗布方法</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#b04a3a;font-weight:700">要再収録</span></td><td class='s'>不明。候補: TAKE08(C0008) 0:11:58〜0:30:47／TAKE09(C0009) 0:39:31〜0:47:41</td><td class='s'>文字起こしに「コンディション1」のラベルなし。定義確定後、既存画で足りれば再収録不要へ変更。</td></tr><tr><td class='c'>40</td><td><code>LS_5-4_コンディション2の塗布方法.mp4</code></td><td>コンディション2の塗布方法</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#b04a3a;font-weight:700">要再収録</span></td><td class='s'>不明。候補: TAKE08(C0008) 0:11:58〜0:30:47／TAKE09(C0009) 0:39:31〜0:47:41</td><td class='s'>文字起こしに「コンディション2」のラベルなし。5-3との対応を推測しない。</td></tr><tr><td class='c'>41</td><td><code>LS_5-5_施術直後のオフ方法.mp4</code></td><td>施術直後のオフ方法</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE07(C0007) 0:00:00〜0:13:45</td><td class='s'>C0006直後の連続クリップだが、音声上「施術直後」の章名はない。映像メタデータで連続性確認。</td></tr><tr><td colspan='7' class='grp'>PART6 トラブルシューティング（6-1〜6-9）｜実技｜主素材: TAKE09〜10</td></tr><tr><td class='c'>42</td><td><code>LS_6-1_粘着が残る原因と対策.mp4</code></td><td>粘着が残る原因と対策</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE09(C0009) 0:13:57〜0:24:39＋TAKE10(C0010) 0:09:09〜0:10:32、0:12:50〜0:14:18</td><td class='s'>表面凸凹、擦り込み、厚すぎ、乾燥、拭き取り、液過多。</td></tr><tr><td class='c'>43</td><td><code>LS_6-2_先端が欠ける原因と対策.mp4</code></td><td>先端が欠ける原因と対策</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE09(C0009) 0:01:15〜0:13:57、0:24:39〜0:39:31、0:47:41〜0:49:17＋C0010 </td><td class='s'>ストレスポイント不足は明瞭さ要確認。先端2mm角度カットは未回収。</td></tr><tr><td class='c'>44</td><td><code>LS_6-3_リフトする原因と対策.mp4</code></td><td>リフトする原因と対策</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE09(C0009) 0:13:57〜0:22:54＋TAKE10(C0010) 0:04:44〜0:07:09</td><td class='s'>傷、擦り込み、皮膚付着。</td></tr><tr><td class='c'>45</td><td><code>LS_6-4_周囲が黒ずむ原因と対策.mp4</code></td><td>周囲が黒ずむ原因と対策</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE09(C0009) 0:30:52〜0:31:47＋TAKE10(C0010) 0:01:58〜0:07:09</td><td class='s'>根元空けすぎ／攻めすぎ／皮膚付着。</td></tr><tr><td class='c'>46</td><td><code>LS_6-5_ジェルがズレる原因と対策.mp4</code></td><td>ジェルがズレる原因と対策</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE09(C0009) 0:17:54〜0:22:54＋TAKE10(C0010) 0:10:32〜0:12:24</td><td class='s'>塗布量と硬化不良をAIナレーションで結ぶ。</td></tr><tr><td class='c'>47</td><td><code>LS_6-6_トップが曇る原因と対策.mp4</code></td><td>トップが曇る原因と対策</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE10(C0010) 0:09:09〜0:10:32</td><td class='s'>誤った拭き取りは収録。曇りTop／艶Topの結果比較は未収録。</td></tr><tr><td class='c'>48</td><td><code>LS_6-7_薄い爪への対応.mp4</code></td><td>薄い爪への対応</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE08(C0008) 0:11:58〜0:16:47</td><td class='s'>従来ジェルを薄く一層残す方法。</td></tr><tr><td class='c'>49</td><td><code>LS_6-8_フィルイン対応.mp4</code></td><td>フィルイン対応</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE08(C0008) 0:05:11〜0:30:47</td><td class='s'>準備から次回オフまで。0:18:37〜0:20:43は除外。</td></tr><tr><td class='c'>50</td><td><code>LS_6-9_相性判断と事前説明.mp4</code></td><td>相性判断と事前説明</td><td class='c'><span class="tag" style="background:#c9a9a0;color:#fff">C スライド+AI音声</span></td><td class='c'><span style="color:#a8823f;font-weight:700">スライド待ち</span></td><td class='s'>スライド支給素材＋AI音声</td><td class='s'>章固有の実演・口頭説明は収録に見当たらない。</td></tr><tr><td colspan='7' class='grp'>全体エンディング＋応用技術（章番号外）</td></tr><tr><td class='c'>51</td><td><code>LS_ED_全体エンディング.mp4</code></td><td>全体エンディング</td><td class='c'><span class="tag" style="background:#6d5440;color:#fff">A 本人実写</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">収録済み</span></td><td class='s'>TAKE05（B/C0005 0:00:20〜0:04:22）</td><td class='s'>本人実写。言い直し多数→選別要</td></tr><tr><td class='c'>--</td><td><code>（応用技術: エクステ3種＋亀裂リペア）</code></td><td>章番号・本数は先方確認待ち（D12で納品対象確定）</td><td class='c'><span class="tag" style="background:#a8823f;color:#fff">B 実技+AI音声</span></td><td class='c'><span style="color:#4a7a4a;font-weight:700">素材あり</span></td><td class='s'>TAKE11・TAKE12</td><td class='s'>本講座内か別セミナーか未確定</td></tr>
-  </table></div>
-</section>
-
-<!-- ================= 仕様・リンク ================= -->
 <section id="spec">
-  <h2 style="background:#6d6154">⚙ 仕様・リンク集</h2>
-  <div class="kv">
-    <div class="k"><b>映像仕様（4カメ共通）</b>3840×2160 / 59.94p / HEVC。重い場合はプロキシ（ProRes Proxy 960×540目安）</div>
-    <div class="k"><b>音声</b>PCM 48kHz 2ch。<b>正はBカメ（ピンマイク）</b></div>
-    <div class="k"><b>色</b>BカメはLog収録 → Rec.709 LUT必須・他カメと色合わせ</div>
-    <div class="k"><b>編集ルール</b>一人称「わたし」／視聴順依存の言い回しNG／「塗る」でなく「塗布」</div>
+  <h2 style="background:#6d6154">⚙ シーケンス対応表・仕様</h2>
+  <div class="tablewrap"><table>
+    <tr><th>シーケンス</th><th>内容</th><th>カメラ</th><th>使う動画</th></tr>
+    <tr><td class='c'><b>SYNC_TAKE04</b></td><td>本人トーク 1-1〜1-6（67分）</td><td class='c'>2cam</td><td class='s'>LS_1</td></tr><tr><td class='c'><b>SYNC_TAKE05</b></td><td>全体エンディング</td><td class='c'>2cam</td><td class='s'>LS_7</td></tr><tr><td class='c'><b>SYNC_TAKE06</b></td><td>甘皮ケア〜基本実技（62分）</td><td class='c'>4cam</td><td class='s'>LS_4・LS_5</td></tr><tr><td class='c'><b>SYNC_TAKE07</b></td><td>簡単オフ</td><td class='c'>4cam</td><td class='s'>LS_4・LS_5</td></tr><tr><td class='c'><b>SYNC_TAKE08</b></td><td>マシン・フィルイン</td><td class='c'>4cam</td><td class='s'>LS_4〜6</td></tr><tr><td class='c'><b>SYNC_TAKE09</b></td><td>塗布量比較・トラブル（49分）</td><td class='c'>4cam</td><td class='s'>LS_4・LS_6</td></tr><tr><td class='c'><b>SYNC_TAKE10</b></td><td>硬化不良・拭き取りNG</td><td class='c'>4cam</td><td class='s'>LS_4・LS_6</td></tr><tr><td class='c'><b>SYNC_TAKE11</b></td><td>亀裂リペア2種</td><td class='c'>4cam</td><td class='s'>応用技術（確認中）</td></tr><tr><td class='c'><b>SYNC_TAKE12</b></td><td>エクステ（50分）</td><td class='c'>4cam</td><td class='s'>応用技術（確認中）</td></tr><tr><td class='c'><b>SYNC_TAKE13</b></td><td>物撮り 白バック</td><td class='c'>2cam</td><td class='s'>LS_3ほか差し込み</td></tr><tr><td class='c'><b>SYNC_TAKE01〜03</b></td><td>テスト・リハ</td><td class='c'>2cam</td><td class='s'>使わない</td></tr>
+  </table></div>
+  <div class="kv" style="margin-top:10px">
+    <div class="k"><b>映像</b>3840×2160 / 59.94p / HEVC。重ければプロキシ（ProRes Proxy 960×540）</div>
+    <div class="k"><b>音声・色</b>正はBカメ（ピンマイク）。<b>BカメはLog収録→Rec.709 LUT必須</b>・他カメと色合わせ</div>
+    <div class="k"><b>言葉のルール</b>一人称「わたし」／視聴順依存の言い回しNG／「塗る」でなく「塗布」</div>
     <div class="k"><b>書き出し</b>納品仕様は配信先確定後に連絡。粗編はシーケンス設定のままでOK</div>
-    <div class="k"><b>リンク</b><a href="tone.html">トンマナ2案（たたき台）</a>／<a href="design.html">構成・実映像スチール</a>／<a href="https://utage-system.com/p/wCUJG4m1TlTi">進行ページ（先方向け）</a></div>
   </div>
 </section>
 
-<footer>MIHONAILS × PRORIUM ｜ 制作ハブ ｜ 不明点は担当スレッドへ</footer>
+<footer>MIHONAILS × PRORIUM ｜ 制作ハブ ｜ 詳細資料: <a href="tone.html">トンマナ</a>・<a href="design.html">構成提案</a></footer>
 </div>
 </body>
 </html>
